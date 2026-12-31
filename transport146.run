@@ -1,0 +1,19 @@
+cyclic h 2 order 4 colours 6 OK
+inversion h 2 order 12 colours 14 OK
+odd-factor action h 2 order 20 colours 22 OK
+cyclic h 4 order 8 colours 10 OK
+inversion h 4 order 24 colours 26 OK
+odd-factor action h 4 order 40 colours 42 OK
+cyclic h 8 order 16 colours 18 OK
+inversion h 8 order 48 colours 50 OK
+odd-factor action h 8 order 80 colours 82 OK
+cyclic h 16 order 32 colours 34 OK
+inversion h 16 order 96 colours 98 OK
+odd-factor action h 16 order 160 colours 162 OK
+cyclic 9 h 2 order 36 colours 38 OK
+C7:C3 h 2 order 84 colours 86 OK
+Heisenberg rotation h 2 order 108 colours 110 OK
+cyclic 9 h 4 order 72 colours 74 OK
+C7:C3 h 4 order 168 colours 170 OK
+Heisenberg rotation h 4 order 216 colours 218 OK
+5^2:3 mixed h 2 order 300 colours 302 OK

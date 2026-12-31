@@ -1,0 +1,2 @@
+four distinct shifts, translated to contain zero: 82160 minimum choices: 3
+five shifts with no common avoiding matrix: [(0, 0, 0, 0), (0, 0, 0, 1), (0, 0, 0, 2), (0, 0, 1, 0), (0, 0, 2, 0)]

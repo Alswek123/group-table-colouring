@@ -1,0 +1,29 @@
+C2                               ordinary order    2,    4 colours, OK
+six +                                 six order    6,    8 colours, OK
+C9 +                               common order   18,   20 colours, OK
+C3 x C5 +                           sole+ order   30,   32 colours, OK
+C5 x C3 +                     separate @1 order   30,   32 colours, OK
+3 then 5 then 3 +             separate @2 order   90,   92 colours, OK
+C3^3 +                             common order   54,   56 colours, OK
+3,3,7 +                            common order  126,  128 colours, OK
+3,3,vector 3 +                     common order  162,  164 colours, OK
+C7:C3                               sole+ order   42,   44 colours, OK
+C7:C3 x C3                    separate @2 order  126,  128 colours, OK
+cyclic 27                          common order   54,   56 colours, OK
+5^2:3 vector +                      sole+ order  150,  152 colours, OK
+Heisenberg 27 +                    common order   54,   56 colours, OK
+six -                                 six order    6,    8 colours, OK
+C9 -                          separate @1 order   18,   20 colours, OK
+C3 x C5 -                           sole- order   30,   32 colours, OK
+C5 x C3 -                     separate @1 order   30,   32 colours, OK
+3 then 5 then 3 -             separate @1 order   90,   92 colours, OK
+C3^3 -                        separate @2 order   54,   56 colours, OK
+3,3,7 -                       separate @1 order  126,  128 colours, OK
+3,3,vector 3 -                separate @1 order  162,  164 colours, OK
+5^2:3 vector -                      sole- order  150,  152 colours, OK
+Heisenberg 27 -               separate @1 order   54,   56 colours, OK
+F3^2 plus                        ordinary order   18,   20 colours, OK
+F3^2 mixed                       ordinary order   18,   20 colours, OK
+F3^2 shear split              separate @2 order  162,  164 colours, OK
+F3^2 shear tail                    common order  162,  164 colours, OK
+5,3,3,3                       separate @1 order  270,  272 colours, OK
